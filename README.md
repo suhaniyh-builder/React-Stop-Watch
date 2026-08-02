@@ -11,15 +11,14 @@ The application allows users to start, stop, and reset a timer with interactive 
 ## Features
 
 -  Start, Stop, and Reset timer
-- Pixel-art inspired interface
+- Pixel-art design
 - Button click sound effects
 - Welcome guide screen
 - Built with React Hooks (`useState` and `useRef`)
 
 ## Built With
 
-- React
-- Vite
+- React + Vite
 - JavaScript
 - CSS3
 - HTML5
@@ -52,7 +51,7 @@ npm run dev
 
 Open the local development URL shown in the terminal (usually `http://localhost:5173`).
 
-Made with ❤️ by **Suhani**
+Made 🦀 by **Suhani**
 
 # React + Vite
 
