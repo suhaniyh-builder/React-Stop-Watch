@@ -48,7 +48,8 @@ function App() {
   if (showGuide) {
   return (
     <div className="guide">
-      <h2>Welcome!!! This is button feature guide.</h2>
+      <h2>Welcome!!! </h2><h2>Before you begin,
+        learn what each button does..</h2>
 
       <p><img src={start} alt="Start Button"/> = Start</p>
       <p><img className="stopGuide" src={stop} alt="Stop Button"/> = Stop</p>
