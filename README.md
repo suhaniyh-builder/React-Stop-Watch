@@ -1,5 +1,6 @@
 # ⏱️ Stop Watch
-<img width="553" height="554" alt="watch" src="https://github.com/user-attachments/assets/db63a7da-b7a0-4d56-88bc-80c8df1a5267" />
+<img width="305" height="483" alt="watch" src="https://github.com/user-attachments/assets/13285324-8765-48cc-8c25-712a23de4bdb" />
+
 
 ## About
 
@@ -28,8 +29,9 @@ The application allows users to start, stop, and reset a timer with interactive 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/settimer.git
+git clone https://github.com/suhaniyh-builder/React-Stop-Watch.git
 ```
+<img width="305" height="483" alt="watch" src="https://github.com/user-attachments/assets/ba31acf8-baf4-4bd4-98a4-3497484e2d8b" />
 
 ### Navigate to the project folder
 
