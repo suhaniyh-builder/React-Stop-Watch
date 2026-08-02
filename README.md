@@ -35,7 +35,7 @@ git clone https://github.com/suhaniyh-builder/React-Stop-Watch.git
 ### Navigate to the project folder
 
 ```bash
-cd settimer
+cd SETTIMER
 ```
 
 ### Install dependencies
@@ -51,28 +51,6 @@ npm run dev
 ```
 
 Open the local development URL shown in the terminal (usually `http://localhost:5173`).
-
-## Project Structure
-
-```text
-settimer/
-│── public/
-│── src/
-│   ├── assets/
-│   │   ├── audio/
-│   │   ├── frame.png
-│   │   ├── screen.png
-│   │   ├── start.png
-│   │   ├── stop.png
-│   │   ├── reset.png
-│   ├── App.jsx
-│   ├── App.css
-│   └── main.jsx
-│── index.html
-│── package.json
-│── vite.config.js
-│── README.md
-```
 
 Made with ❤️ by **Suhani**
 
