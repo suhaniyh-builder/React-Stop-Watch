@@ -31,7 +31,6 @@ The application allows users to start, stop, and reset a timer with interactive 
 ```bash
 git clone https://github.com/suhaniyh-builder/React-Stop-Watch.git
 ```
-<img width="305" height="483" alt="watch" src="https://github.com/user-attachments/assets/ba31acf8-baf4-4bd4-98a4-3497484e2d8b" />
 
 ### Navigate to the project folder
 
