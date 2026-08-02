@@ -1,3 +1,59 @@
+# ⏱️ Stop Watch
+<img width="305" height="483" alt="watch" src="https://github.com/user-attachments/assets/13285324-8765-48cc-8c25-712a23de4bdb" />
+
+
+## About
+
+A simple pixel-art stopwatch built with React.
+
+The application allows users to start, stop, and reset a timer with interactive pixel-style buttons and click sound effects. A beginner-friendly guide screen is displayed when the application first opens to explain each button's function.
+
+## Features
+
+-  Start, Stop, and Reset timer
+- Pixel-art inspired interface
+- Button click sound effects
+- Welcome guide screen
+- Built with React Hooks (`useState` and `useRef`)
+
+## Built With
+
+- React
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/suhaniyh-builder/React-Stop-Watch.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd SETTIMER
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open the local development URL shown in the terminal (usually `http://localhost:5173`).
+
+Made with ❤️ by **Suhani**
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
