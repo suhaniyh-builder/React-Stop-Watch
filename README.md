@@ -1,5 +1,6 @@
 # ⏱️ Stop Watch
-<img width="305" height="483" alt="watch" src="https://github.com/user-attachments/assets/13285324-8765-48cc-8c25-712a23de4bdb" />
+<img width="1443" height="817" alt="bg" src="https://github.com/user-attachments/assets/ac0018fa-0344-4323-9c8a-5a7145014b5f" />
+
 
 
 ## About
