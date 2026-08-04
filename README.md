@@ -7,7 +7,7 @@
 
 A simple pixel-art stopwatch built with React.
 
-The application allows users to start, stop, and reset a timer with interactive pixel-style buttons and click sound effects. A beginner-friendly guide screen is displayed when the application first opens to explain each button's function.
+The application allows users to start, stop, and reset a timer with interactive pixel-style buttons and click sound effects. A guide screen is displayed when the application first opens to explain each button's function.
 
 ## Features
 
