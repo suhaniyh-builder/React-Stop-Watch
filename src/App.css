@@ -13,7 +13,7 @@ body {
     background-color:antiquewhite;
     border: 7px solid #bb60b0;
     box-shadow:
-    0 0 0 8px #f3f2e6,
+    0 0 0 8px #eeebd2,
     0 0 1000px rgba(235, 238, 168, 0.6);
     border-radius: 20px;
     
@@ -50,8 +50,6 @@ body {
     top: -45px;
     left: 6px;
 }
-
-
 
 .time {
     position: absolute;
